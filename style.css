@@ -20,6 +20,10 @@ button:disabled{opacity:.6;cursor:default}
 #lamps i{width:13px;height:18px;border-radius:50% 50% 50% 50%/65% 65% 35% 35%;border:1.5px solid #fff3dc88;transition:.8s}
 #lamps i.on{background:#ffc766;border-color:#ffe7b5;box-shadow:0 0 14px 3px #ffb04a99}
 #mute{pointer-events:auto;font-size:16px;min-height:44px;padding:4px 18px}
+#tools{display:flex;gap:8px;align-items:center;flex:none}
+#full{pointer-events:auto;width:44px;min-height:44px;padding:0;display:grid;place-items:center}
+.film #full,.film #mute{pointer-events:none}
+@media(orientation:portrait){#tools{flex-direction:column;align-items:flex-end}}
 #say{position:fixed;left:50%;bottom:max(9vh,34px);width:min(680px,calc(100vw - 44px));margin:0;transform:translateX(-50%);text-align:center;font-size:clamp(21px,2.1vw,29px);line-height:1.35;text-wrap:balance;text-shadow:0 1px 3px #050a1a,0 0 26px #050a1a,0 0 12px #050a1acc;opacity:0;transition:opacity .7s;pointer-events:none}
 #say.on{opacity:1}
 #bars{background:linear-gradient(transparent 66%,#081028b8)}
