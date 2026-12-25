@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#07131f">
+<title>The girl who kept the light: The snow garden</title>
+<link rel="icon" href="pics/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;1,400&family=Noto+Serif+Bengali:wght@600&family=Atma:wght@500&family=Elsie+Swash+Caps:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-chapter="path" data-part="snow">
+<canvas id="view" aria-label="Fog on a road at night, and a broken lantern in the grass. Later a warm room, a frozen garden, a bus, and a street in a city."></canvas>
+<div id="bars"></div>
+<div id="hud"><div id="lamps" aria-label="What is done so far"></div><button id="mute" aria-pressed="false">Sound on</button></div>
+<p id="say" aria-live="polite"></p>
+<p id="hint"></p>
+<div id="stick"><i></i></div>
+<section id="title">
+  <h1>The girl who kept the light</h1>
+  <p>Chapter four: The snow garden</p>
+  <button id="begin" disabled>Letting the fog in</button>
+</section>
+<section id="end" hidden>
+  <p>End of chapter four</p>
+  <div><button id="stay">Play it again</button></div>
+</section>
+<script src="js/chapters.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="js/light.js"></script>
+<script src="js/garden.js"></script>
+<script src="js/road.js"></script>
+<script src="js/land.js"></script>
+<script src="js/city.js"></script>
+<script src="js/girl.js"></script>
+<script src="js/things.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/controls.js"></script>
+<script src="js/stage.js"></script>
+<script src="js/snow.js"></script>
+</body>
+</html>

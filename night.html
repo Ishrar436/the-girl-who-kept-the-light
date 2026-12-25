@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#07131f">
+<title>The girl who kept the light: The night the stars went out</title>
+<link rel="icon" href="pics/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;1,400&family=Elsie+Swash+Caps:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-chapter="loss">
+<canvas id="view" aria-label="A dark garden and a long road in the rain. A girl walks alone with a small lantern."></canvas>
+<div id="bars"></div>
+<div id="hud"><div id="lamps" aria-label="Lamps still burning"></div><button id="mute" aria-pressed="false">Sound on</button></div>
+<p id="say" aria-live="polite"></p>
+<p id="hint"></p>
+<div id="stick"><i></i></div>
+<section id="title">
+  <h1>The girl who kept the light</h1>
+  <p>Chapter two: The night the stars went out</p>
+  <button id="begin" disabled>Opening the garden</button>
+</section>
+<section id="end" hidden>
+  <p>End of chapter two</p>
+  <div><button id="stay">Play it again</button></div>
+</section>
+<script src="js/chapters.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="js/light.js"></script>
+<script src="js/garden.js"></script>
+<script src="js/road.js"></script>
+<script src="js/girl.js"></script>
+<script src="js/things.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/controls.js"></script>
+<script src="js/stage.js"></script>
+<script src="js/loss.js"></script>
+</body>
+</html>

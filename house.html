@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b1530">
+<title>The girl who kept the light: The golden house</title>
+<link rel="icon" href="pics/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;1,400&family=Elsie+Swash+Caps:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view" aria-label="A moonlit garden with an old golden house. A girl with a lantern walks through it."></canvas>
+<div id="bars"></div>
+<div id="hud"><div id="lamps" aria-label="Lamps lit"></div><button id="mute" aria-pressed="false">Sound on</button></div>
+<p id="say" aria-live="polite"></p>
+<p id="hint"></p>
+<div id="stick"><i></i></div>
+<button id="skip" hidden>Skip</button>
+<section id="title">
+  <h1>The girl who kept the light</h1>
+  <p>Chapter one: The golden house</p>
+  <button id="begin" disabled>Lighting the garden</button>
+</section>
+<section id="end" hidden>
+  <p>End of chapter one</p>
+  <div><button id="stay">Stay in the garden</button></div>
+</section>
+<script src="js/chapters.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="js/light.js"></script>
+<script src="js/garden.js"></script>
+<script src="js/girl.js"></script>
+<script src="js/things.js"></script>
+<script src="js/presents.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/controls.js"></script>
+<script src="js/prologue.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
