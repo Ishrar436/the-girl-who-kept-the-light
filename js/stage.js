@@ -26,7 +26,7 @@ G.makeStage = o => {
       room += (d - room) * (1 - Math.exp(-dt * (d < room ? 16 : 3.2))); p = eye.clone().addScaledVector(dir, room); p.y = Math.max(p.y, G.land(p.x, p.z) + 1.1, .75); q = p.clone().addScaledVector(look, -10); S.girl.show(room > 1.35) }
     if (S.mode === 'play') { if (!blend) { shot0.copy(shot); aim0.copy(aim) } blend = Math.min(1, blend + dt / 2.4); const e = ss(0, 1, blend); shot.copy(shot0).lerp(p, e); aim.copy(aim0).lerp(q, e) } else { if (blend) S.girl.show(true); blend = 0; const k = S.mode === 'title' || S.snap ? 1 : 1 - Math.exp(-dt * .7); shot.lerp(p, k); aim.lerp(q, k) } cam.position.copy(shot); cam.lookAt(aim); if (S.roll) cam.rotateZ(S.roll); cam.updateMatrixWorld() };
 
-  const step = dt => { const t = S.t += dt; U.uTime.value = t; C.active = S.mode === 'play'; C.step(dt); for (const q of later.filter(q => q[0] <= t)) { later.splice(later.indexOf(q), 1); q[1]() } o.step(dt, t); view(dt); if (S.mode !== 'title') talk(t) };
+  const step = dt => { const t = S.t += dt; U.uTime.value = t; C.only = !!o.look && S.mode === 'film'; C.active = S.mode === 'play' || C.only; C.step(dt); for (const q of later.filter(q => q[0] <= t)) { later.splice(later.indexOf(q), 1); q[1]() } o.step(dt, t); view(dt); if (S.mode !== 'title') talk(t) };
   const draw = () => { if (S.mirror) S.mirror.draw(r, scene, cam); film.render(scene, cam) };
   let last = 0, slow = 0, seen = 0; const frame = now => { const raw = (now - last) / 1000 || .016; last = now; step(Math.min(.05, raw)); draw(); if (raw < .25 && !document.hidden) { slow += raw; if (++seen === 70) { if (slow / 70 > .037 && dpr > .85) { dpr = Math.max(.8, dpr * .82); size() } seen = slow = 0 } } if (!G.paused) requestAnimationFrame(frame) };
 
